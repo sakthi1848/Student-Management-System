@@ -7,7 +7,6 @@ A menu-driven Python CRUD application to add, view, search, update, and delete s
 - **Repository:** https://github.com/sakthi1848/Student-Management-System
 - **Main Source File:** [student_management.py](https://github.com/sakthi1848/Student-Management-System/blob/main/student_management.py)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -47,5 +46,4 @@ python student_management.py
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
